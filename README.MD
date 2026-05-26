@@ -17,5 +17,5 @@ Este projeto consiste na automação de testes End-to-End (E2E) para o site [Sau
 
 1. Clone o repositório:
 ```bash
-git clone [https://github.com/SEU_USUARIO/automacao-saucedemo.git](https://github.com/SEU_USUARIO/automacao-saucedemo.git)
+git clone https://github.com/BrunoAlves20/automacao-saucedemo.git
 cd automacao-saucedemo
