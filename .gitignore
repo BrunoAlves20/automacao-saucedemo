@@ -1,0 +1,9 @@
+# Ambientes Virtuais
+venv/
+env/
+# Arquivos temporários do Python e Pytest
+__pycache__/
+.pytest_cache/
+*.pyc
+# Relatórios do Playwright (caso grave vídeos depois)
+test-results/
